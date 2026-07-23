@@ -2,7 +2,7 @@
 name: DeepEval LLM Evaluation
 description: Test LLM applications with DeepEval, pytest-style unit tests for LLM outputs using G-Eval, answer relevancy, faithfulness, hallucination and custom metrics, with CI quality gates and dataset-driven regression runs.
 version: 1.0.0
-author: thetestingacademy
+author: Bhavini Patel
 license: MIT
 testingTypes: [llm-evals, unit, regression]
 frameworks: [deepeval, pytest]
